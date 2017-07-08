@@ -1,5 +1,4 @@
-Welcome to the tribe-kitchen wiki!
+Welcome to the **tribe-kitchen** project wiki! A single-application app develop by Intellisys D'Corp to supply the Food Registration and Management necessities of the company. This was created as a Training Project to fulfill Agile Development Approaches and also open the breach to TDD development paradigm.
 
 # Main Topics:
-
 * [Git Workflow](https://github.com/intellisys/tribe-kitchen/wiki/Git-Workflow)
