@@ -1,0 +1,1 @@
+I was proposed to use the basic Git Workflow with 2 main branches, feature branches and versions/hotfix branches for Tag Versioning.
