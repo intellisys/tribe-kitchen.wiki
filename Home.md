@@ -3,3 +3,4 @@ Welcome to the **tribe-kitchen** project wiki! A single-application app develope
 # Main Topics:
 * [Git Workflow](https://github.com/intellisys/tribe-kitchen/wiki/Git-Workflow)
 * [Test Driven Development (TDD) in JS](https://github.com/intellisys/tribe-kitchen/wiki/Test-Driven-Development-(TDD))
+* [CI and Jenkins](https://github.com/intellisys/tribe-kitchen/wiki/CI-and-Jenkins)
